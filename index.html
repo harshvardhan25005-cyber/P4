@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Aid Foundation</title>
+    
+    <style>
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            color: #333;
+            scroll-behavior: smooth;
+            background-color: #f4f4f9; 
+        }
+
+        .container {
+            width: 80%;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px 0;
+        }
+
+        :root {
+            --main-color: #0070c0; 
+            --accent-color: #00994d; 
+            --bg-light: #fff;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 10px 20px;
+            margin-top: 15px;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: bold;
+            text-align: center;
+            background-color: var(--main-color);
+            color: white;
+            transition: background-color 0.3s;
+        }
+        
+        .button:hover {
+            background-color: #005a9c;
+        }
+
+        header {
+            background-color: var(--main-color);
+            color: white;
+            padding: 10px 0;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        header h1 {
+            margin: 0;
+            font-size: 1.8em;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 10px 0 0 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            padding: 8px 15px;
+            margin: 0 5px;
+            display: block;
+        }
+
+        section {
+            padding: 50px 0;
+            text-align: center;
+        }
+
+        h2 {
+            color: var(--main-color);
+            margin-bottom: 30px;
+            border-bottom: 2px solid #ddd;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+  
+        #hero {
+            background-color: #e0f7ff;
+            padding: 80px 0;
+        }
+
+        #hero p {
+            font-size: 1.2em;
+            max-width: 600px;
+            margin: 20px auto;
+        }
+
+
+        #events .event-list {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        
+        .event-card {
+            background-color: var(--bg-light);
+            border: 1px solid #ccc;
+            padding: 20px;
+            width: 40%;
+            min-width: 250px;
+            text-align: left;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .event-card h3 {
+            color: var(--accent-color);
+            margin-top: 0;
+        }
+
+        #donate, #volunteer {
+            background-color: var(--bg-light);
+        }
+
+        #donate p, #volunteer p {
+            max-width: 700px;
+            margin: 0 auto 20px auto;
+        }
+
+        #volunteer ul {
+            list-style: none;
+            padding: 0;
+            margin-top: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        #volunteer ul li {
+            background-color: #f0fff0;
+            border: 1px solid var(--accent-color);
+            padding: 15px;
+            width: 30%;
+            text-align: center;
+        }
+
+  
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            font-size: 0.9em;
+        }
+        
+        footer a {
+            color: var(--main-color);
+            text-decoration: none;
+        }
+
+    </style>
+    </head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Community Aid Foundation</h1>
+            <nav>
+                <ul>
+                    <li><a href="#mission">Mission</a></li>
+                    <li><a href="#events">Events</a></li>
+                    <li><a href="#donate">Donate</a></li>
+                    <li><a href="#volunteer">Volunteer</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero">
+        <div class="container">
+            <h2>Changing Lives, One Step at a Time.</h2>
+            <p>We are dedicated to providing support and resources for education and health in local communities. Your help makes a direct impact.</p>
+            <a href="#donate" class="button">Support Our Cause</a>
+        </div>
+    </section>
+
+    <section id="mission">
+        <div class="container">
+            <h2>Our Mission</h2>
+            <p>Our goal is simple: to ensure every person has access to basic necessities and opportunities for growth. We operate through *transparency, community partnership, and sustainable action* to achieve lasting change.</p>
+        </div>
+    </section>
+
+    <section id="events">
+        <div class="container">
+            <h2>Upcoming Events</h2>
+            <div class="event-list">
+                <div class="event-card">
+                    <h3>Charity Fun Run</h3>
+                    <p>🗓 *Date:* May 15th | 📍 *Location:* Central Park</p>
+                    <p>Run, walk, or jog to raise funds for our student scholarship program.</p>
+                    <a href="#" class="button" style="background-color: var(--accent-color);">Details</a>
+                </div>
+                <div class="event-card">
+                    <h3>Winter Coat Drive</h3>
+                    <p>🗓 *Date:* Nov 2nd - 9th | 📍 *Location:* Main Office</p>
+                    <p>Help us collect and distribute warm clothes to those in need this winter.</p>
+                    <a href="#" class="button" style="background-color: var(--accent-color);">Details</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="donate">
+        <div class="container">
+            <h2>How You Can Help</h2>
+            <p>Financial donations power our programs. Choose your method of support:</p>
+            
+            <a href="#" class="button">Give a One-Time Donation</a>
+            <a href="#" class="button" style="background-color: var(--accent-color);">Start a Monthly Gift</a>
+            
+            <p style="margin-top: 30px; font-style: italic;">Note: All donations are tax-deductible.</p>
+        </div>
+    </section>
+
+    <section id="volunteer">
+        <div class="container">
+            <h2>Volunteer Opportunities</h2>
+            <p>We need your time and skills! Find a way to contribute:</p>
+            <ul>
+                <li>*Mentoring:* Spend time tutoring students after school.</li>
+                <li>*Logistics:* Help organize and manage event resources.</li>
+                <li>*Admin Support:* Assist with database entry and communications.</li>
+            </ul>
+            <a href="#" class="button">Apply to Volunteer</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>Community Aid Foundation | &copy; 2026. All Rights Reserved.</p>
+            <p><a href="mailto:contact@aid.org">contact@aid.org</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>
